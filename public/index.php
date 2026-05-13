@@ -218,7 +218,7 @@ $schema = [
   <meta property="og:description" content="Ремонт и обслуживание легковых автомобилей. По отзывам клиенты отмечают быстрый отклик, человеческое общение и помощь с запчастями.">
   <meta property="og:url" content="<?= e($siteUrl . '/') ?>">
   <meta name="theme-color" content="#0f5c4a">
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20260513-4">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20260513-5">
   <script type="application/ld+json" nonce="<?= e($nonce) ?>"><?= json_encode($schema, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) ?: '{}' ?></script>
 </head>
 <body>
