@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="720" viewBox="0 0 920 720" role="img" aria-labelledby="title desc">
+  <title id="title">Схема обращения в автосервис Заречье</title>
+  <desc id="desc">Абстрактная схема маршрута: звонок, осмотр автомобиля, подбор запчастей и ремонт.</desc>
+  <rect width="920" height="720" rx="42" fill="#eef5f1"/>
+  <path d="M88 566C164 468 250 504 320 405C406 282 492 329 579 228C651 144 737 149 832 92" fill="none" stroke="#0f5c4a" stroke-width="18" stroke-linecap="round"/>
+  <path d="M88 566C164 468 250 504 320 405C406 282 492 329 579 228C651 144 737 149 832 92" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-dasharray="18 26"/>
+  <circle cx="88" cy="566" r="34" fill="#0f5c4a"/>
+  <circle cx="579" cy="228" r="34" fill="#b36b2c"/>
+  <circle cx="832" cy="92" r="34" fill="#17201b"/>
+  <g fill="#ffffff" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M72 566h32M88 550v32"/>
+    <path d="M564 228h30M579 213v30"/>
+    <path d="M817 92h30M832 77v30"/>
+  </g>
+  <g transform="translate(105 76)">
+    <rect width="300" height="188" rx="26" fill="#ffffff"/>
+    <path d="M34 58h232M34 96h182M34 134h126" stroke="#d6e4dc" stroke-width="14" stroke-linecap="round"/>
+    <rect x="34" y="30" width="104" height="18" rx="9" fill="#b36b2c"/>
+    <text x="34" y="170" fill="#53625d" font-family="Arial, sans-serif" font-size="24">описали симптом</text>
+  </g>
+  <g transform="translate(470 398)">
+    <rect width="330" height="202" rx="26" fill="#ffffff"/>
+    <path d="M46 64h238M46 104h204M46 144h150" stroke="#d6e4dc" stroke-width="14" stroke-linecap="round"/>
+    <rect x="46" y="30" width="132" height="18" rx="9" fill="#0f5c4a"/>
+    <text x="46" y="178" fill="#53625d" font-family="Arial, sans-serif" font-size="24">осмотр и план работ</text>
+  </g>
+  <g transform="translate(250 285)">
+    <rect width="204" height="128" rx="24" fill="#17201b"/>
+    <path d="M42 70h120M42 42h70" stroke="#ffffff" stroke-width="12" stroke-linecap="round" opacity=".9"/>
+    <text x="42" y="106" fill="#a8d8c9" font-family="Arial, sans-serif" font-size="22">Ногинск</text>
+  </g>
+  <g transform="translate(646 132)">
+    <rect width="156" height="86" rx="22" fill="#ffffff"/>
+    <text x="30" y="54" fill="#17201b" font-family="Arial, sans-serif" font-size="30" font-weight="700">4,9</text>
+    <text x="86" y="54" fill="#53625d" font-family="Arial, sans-serif" font-size="20">Яндекс</text>
+  </g>
+</svg>

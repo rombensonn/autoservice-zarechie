@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+/vendor/
+/storage/logs/*
+!/storage/logs/.gitkeep
+/storage/leads/*
+!/storage/leads/.gitkeep
+*.log
+.DS_Store
+Thumbs.db
